@@ -1,0 +1,71 @@
+HTML FORM ASSIGNMENT
+Student Registration Form
+Submitted by: Aditya Santosh Bajare 
+Program: Kiran Academy Internship Program
+Task: Create a student registration form using HTML
+Source Code
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+ 
+    <h2>Student Registration Form</h2>
+ 
+    <form action="#" method="post">
+ 
+        <label>Full Name:</label>
+        <input type="text" name="fullname" required>
+        <br><br>
+ 
+        <label>Username:</label>
+        <input type="text" name="username" required>
+        <br><br>
+ 
+        <label>Password:</label>
+        <input type="password" name="password" required>
+        <br><br>
+ 
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+ 
+        <label>Contact Number:</label>
+        <input type="tel" name="contact" pattern="[0-9]{10}" required>
+        <br><br>
+ 
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+ 
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+ 
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="computer">Computer Engineering</option>
+            <option value="it">Information Technology</option>
+            <option value="other">Other</option>
+        </select>
+        <br><br>
+ 
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="35"></textarea>
+        <br><br>
+ 
+        <input type="checkbox" name="agree" required>
+        I agree to the terms and conditions
+        <br><br>
+ 
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+ 
+    </form>
+ 
+</body>
+</html>
